@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grahana"
+version = "0.2.0"
+description = "Classify exoplanet candidates vs false positives from planetary features"
+authors = [
+  { name = "Anmol" }
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.23,<2",
+  "tensorflow",     # Allow newer TF (needed for Py3.12)
+  "protobuf<5",     # Pin protobuf to satisfy mediapipe
+  "scikit-learn",   # Required for scaler and encoder pickle files
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["grahana"]
+
+[tool.setuptools.package-data]
+grahana = ["exoplanet_model.h5", "scaler.pkl", "encoder.pkl"]

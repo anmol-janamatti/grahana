@@ -1,0 +1,4 @@
+numpy<2,>=1.23
+tensorflow
+protobuf<5
+scikit-learn

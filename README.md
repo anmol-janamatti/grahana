@@ -4,7 +4,7 @@
 
 ## Installation
 
-Run the following command in the root of the project:
+Run the following command in terminal:
 
 ```bash
 pip install grahana
